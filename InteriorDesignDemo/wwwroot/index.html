@@ -6,16 +6,16 @@
 </head>
 <body>
 <main>
-<header><div class="brand"><span class="brandmark" aria-hidden="true">✳</span> Interior studio</div><span class="mode">LOCAL PREVIEW · FREE</span></header>
-<section class="intro"><h1>See your room<br><em>with a new finish.</em></h1><p>Choose a room and a material. Mark the surface you want to change, then combine them for a quick preview.</p></section>
+<header><div class="brand"><span class="brandmark" aria-hidden="true">✳</span> Interior studio</div><span class="mode">LOCAL AI · NO API FEES</span></header>
+<section class="intro"><h1>See your room<br><em>with a new finish.</em></h1><p>Choose a room and a material. Choose the kind of change you want to make, then let AI edit the room.</p></section>
 <div class="columns">
 <section class="panel">
  <div class="heading"><h2>Room photo</h2><span class="small">JPG or PNG · 8 MB max</span></div>
  <label class="upload" for="room" id="roomEmpty"><span class="uploadIcon">＋</span><strong>Choose a room photo</strong><span>Start with a clear photo of your space</span></label>
  <input id="room" type="file" accept="image/png,image/jpeg" class="file">
  <div id="roomLoaded" hidden>
-  <div id="roomStage"><img id="roomImage" alt="Uploaded room"><div id="selection" hidden></div></div>
-  <div class="imageActions"><span>Drag on the photo to mark the area.</span><button type="button" class="link" id="clearRegion">Clear selection</button><label for="room" class="link">Change photo</label></div>
+  <div id="roomStage"><img id="roomImage" alt="Uploaded room"></div>
+  <div class="imageActions"><span>AI identifies the target automatically and protects the remaining room.</span><label for="room" class="link">Change photo</label></div>
  </div>
 </section>
 <section class="panel">
@@ -35,8 +35,8 @@
  <button id="combine" type="button" disabled>Combine photos <span aria-hidden="true">→</span></button>
 </section>
 <p class="status" id="status" role="status" aria-live="polite"></p>
-<section class="panel result" id="result" hidden><div class="heading"><div><h2>Your preview</h2><p class="small">Material overlay only — not an AI-generated renovation.</p></div><a id="download" download="interior-preview.png" class="secondary">Save image</a></div><img id="output" alt="Combined room preview"></section>
-<footer>Images are processed on this computer. No account, API key or model download required.</footer>
+<section class="panel result" id="result" hidden><div class="heading"><div><h2>Your preview</h2><p class="small">Only the automatically detected surface is eligible to change.</p></div><a id="download" download="interior-preview.png" class="secondary">Save image</a></div><img id="output" alt="Combined room preview"></section>
+<footer>Images are processed on this computer. No account or API key required. Local model setup is required.</footer>
 </main>
 <script src="app.js"></script>
 </body></html>

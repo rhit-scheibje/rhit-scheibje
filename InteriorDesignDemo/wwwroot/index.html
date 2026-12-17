@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interior preview</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><div class="brand"><span class="brandmark" aria-hidden="true">✳</span> Interior studio</div><span class="mode">LOCAL PREVIEW · FREE</span></header>
+<section class="intro"><h1>See your room<br><em>with a new finish.</em></h1><p>Choose a room and a material. Mark the surface you want to change, then combine them for a quick preview.</p></section>
+<div class="columns">
+<section class="panel">
+ <div class="heading"><h2>Room photo</h2><span class="small">JPG or PNG · 8 MB max</span></div>
+ <label class="upload" for="room" id="roomEmpty"><span class="uploadIcon">＋</span><strong>Choose a room photo</strong><span>Start with a clear photo of your space</span></label>
+ <input id="room" type="file" accept="image/png,image/jpeg" class="file">
+ <div id="roomLoaded" hidden>
+  <div id="roomStage"><img id="roomImage" alt="Uploaded room"><div id="selection" hidden></div></div>
+  <div class="imageActions"><span>Drag on the photo to mark the area.</span><button type="button" class="link" id="clearRegion">Clear selection</button><label for="room" class="link">Change photo</label></div>
+ </div>
+</section>
+<section class="panel">
+ <div class="heading"><h2>Reference photo</h2><span class="small">JPG or PNG · 8 MB max</span></div>
+ <label class="upload" for="reference" id="refEmpty"><span class="uploadIcon">＋</span><strong>Choose a finish or item</strong><span>Use a close-up without labels or text</span></label>
+ <input id="reference" type="file" accept="image/png,image/jpeg" class="file">
+ <div id="refLoaded" hidden>
+  <div class="refStage"><img id="refImage" alt="Uploaded material reference"></div>
+  <div class="imageActions"><span>Visual reference only</span><label for="reference" class="link">Change photo</label></div>
+ </div>
+ <label class="field" for="category">What are you changing?</label>
+ <select id="category" disabled><option value="">Select a surface</option></select>
+</section>
+</div>
+<section class="controls">
+ <div><div class="securityTitle"><span class="dot" id="ocrDot"></span><strong id="securityTitle">Checking local safety settings…</strong></div><p id="securityText">This demo accepts only predefined edits.</p></div>
+ <button id="combine" type="button" disabled>Combine photos <span aria-hidden="true">→</span></button>
+</section>
+<p class="status" id="status" role="status" aria-live="polite"></p>
+<section class="panel result" id="result" hidden><div class="heading"><div><h2>Your preview</h2><p class="small">Material overlay only — not an AI-generated renovation.</p></div><a id="download" download="interior-preview.png" class="secondary">Save image</a></div><img id="output" alt="Combined room preview"></section>
+<footer>Images are processed on this computer. No account, API key or model download required.</footer>
+</main>
+<script src="app.js"></script>
+</body></html>
